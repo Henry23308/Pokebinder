@@ -36,5 +36,6 @@ jobs:
             echo 'No Cardmarket data changes.'
           else
             git commit -m 'Update daily Cardmarket Pokémon prices'
-            git push
+            git pull --rebase origin main
+          git push
           fi
