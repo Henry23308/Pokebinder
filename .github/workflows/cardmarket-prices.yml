@@ -1,0 +1,31 @@
+name: Update Cardmarket Pokémon prices
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 4 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: cardmarket-price-sync
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Download official Cardmarket files
+        run: node scripts/update-cardmarket.mjs
+      - name: Publish updated data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add prices/*.json
+          if git diff --cached --quiet; then
+            echo 'No Cardmarket data changes.'
+          else
+            git commit -m 'Update daily Cardmarket Pokémon prices'
+            git push
+          fi
