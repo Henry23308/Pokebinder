@@ -1,10 +1,10 @@
 {
-  "priceEtag": "\"8e84cc78b088595d1b5a418208cee7e0\"",
-  "priceLastModified": "Sat, 19 Dec 2026 01:44:40 GMT",
-  "sourceCreatedAt": "2026-12-19T02:44:36+0100",
+  "priceEtag": "\"705d23e2a33a31071ca096a0a9b0cd8d\"",
+  "priceLastModified": "Sun, 20 Dec 2026 01:41:26 GMT",
+  "sourceCreatedAt": "2026-12-20T02:41:23+0100",
   "rowCount": 81816,
-  "singlesEtag": "\"923eab796ee9283d2e3e8ee6aaf3b586\"",
-  "nonsinglesEtag": "\"f772012b59f36848174df147217068bc\"",
-  "productCount": 81814,
-  "updatedAt": "2026-12-19T04:50:52.318Z"
+  "singlesEtag": "\"dca6e1ae78312e4438874183dfce28d2\"",
+  "nonsinglesEtag": "\"f39c70458f198598e55bc8066734b733\"",
+  "productCount": 81818,
+  "updatedAt": "2026-12-20T04:51:00.749Z"
 }
